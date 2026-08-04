@@ -1,6 +1,6 @@
 # ChargeDIFF
 
-[[`Paper`](https://arxiv.org/abs/2511.14228)]
+[[`Paper`](https://www.nature.com/articles/s41467-026-73985-2)]
 [[`Project Page`](https://parkjunkil.github.io/ChargeDIFF/)]
 
 Code release for the paper [`Generative modelling of inorganic materials with explicit electronic structure (Nat. Commun., 2026)`](https://www.nature.com/articles/s41467-026-73985-2)
