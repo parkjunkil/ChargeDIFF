@@ -78,7 +78,8 @@ wget -O saved_ckpt/chemsys.pth --user-agent="Mozilla/5.0" https://figshare.com/n
 
 ## Download the Charge-MP-20
 
-First create a folder `./data` to download the Charge-MP-20 dataset.
+First create a folder `./data` to download the Charge-MP-20 dataset. The current split is 9:1 into training and held-out test sets; the validation set is intentionally identical to the test set and is provided as a placeholder to accommodate alternative splits.
+
 ```
 mkdir data  # skip if already exists
 wget -O ./data/MP-20-Charge.tar --user-agent="Mozilla/5.0" https://figshare.com/ndownloader/files/58973161
